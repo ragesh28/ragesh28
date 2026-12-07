@@ -451,7 +451,8 @@
         <rect x="736" y="142" width="10" height="10" rx="2" fill="#19452e" data-date="2026-12-04" class="day" style="--tier:#19452e;--on:11.856s"><title>2026-12-04 · 1 contribution</title></rect>
         <rect x="736" y="155" width="10" height="10" rx="2" fill="#17241e" data-date="2026-12-05"/>
         <rect x="749" y="77" width="10" height="10" rx="2" fill="#19452e" data-date="2026-12-06" class="day" style="--tier:#19452e;--on:11.880s"><title>2026-12-06 · 1 contribution</title></rect>
-        <text class="calendar-range" x="73" y="183">Dec 7, 2025 – Dec 6, 2026</text>
+        <rect x="749" y="90" width="10" height="10" rx="2" fill="#17241e" data-date="2026-12-07"/>
+        <text class="calendar-range" x="73" y="183">Dec 7, 2025 – Dec 7, 2026</text>
         <text x="416" y="183" text-anchor="middle" fill="#d6e9dc">565 contributions · 119 active days</text>
         <text class="legend-less" x="629" y="183">Less</text>
         <text class="legend-more" x="759" y="183" text-anchor="end">More</text>
